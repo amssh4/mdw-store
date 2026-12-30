@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mdw-genz.vercel.app/sitemap.xml
+Sitemap: https://amssh4.github.io/mdw-store/sitemap.xml
