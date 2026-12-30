@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mdw-genz.vercel.app/sitemap.xml
